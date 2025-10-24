@@ -1,0 +1,3 @@
+INSERT INTO tb_filmes (titulo, diretor, genero, ano_lancamento, avaliacao, classificacao_indicativa, sinopse)
+VALUES ('A Origem', 'Christopher Nolan', 'Ficção Científica', 2010, 9.0, '14 anos', 'Um ladrão invade sonhos para roubar segredos.'),
+VALUES ('O Senhor dos Anéis: A Sociedade do Anel', 'Peter Jackson', 'Fantasia', 2001, 9.5, '12 anos', 'Um grupo embarca em uma jornada para destruir um anel maligno.');
